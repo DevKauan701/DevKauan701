@@ -5,12 +5,6 @@
 <h1 align="center">Francisco Kauan</h1>
 
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1220,100:2563EB&amp;height=96&amp;section=header">
-</p>
-
-<h1 align="center">Francisco Kauan</h1>
-
-<p align="center">
   <strong>Engenharia de Software · Backend com Java</strong>
 </p>
 
